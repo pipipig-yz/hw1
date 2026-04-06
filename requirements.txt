@@ -1,3 +1,0 @@
-numpy @ file:///Users/ec2-user/croot/numpy_and_numpy_base_1770732576999/work/dist/numpy-2.4.2-cp311-cp311-macosx_12_0_arm64.whl#sha256=8700a6a298764a5388842512d0b122beb2514fbd71caaa3d3ac885edf64c0de2
-packaging @ file:///opt/miniconda3/conda-bld/packaging_1761049079066/work
-pillow @ file:///Users/ec2-user/croot/pillow_1772475248595/work
